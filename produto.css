@@ -1,0 +1,101 @@
+*{
+    margin:0px;
+    box-sizing:border-box;
+}
+html{background-color: rgb(255, 249, 242);}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background-color:  rgb(236, 208, 177);
+}
+
+.part1 ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+.part1 a{
+    text-decoration:none;
+    color:black;
+}
+.compra1{display:flex;
+    align-items:center;
+    gap:15px;}
+    .compra1 a{text-decoration: none;
+    color: white;}
+    .compra1 button{
+        padding:8px 16px;
+        border:none;
+        border-radius:20px;
+        background:rgb(219, 176, 160);
+        cursor:pointer;
+        color:white;
+    }
+    #sac button{
+        width:40px;
+        height:40px;
+        border-radius:50%;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+.img{ width: 700px;
+    height: 600px;
+    border: 1px solid #ccc4c4; }
+.img{ display: flex;
+    align-items: center;
+justify-content: center;}
+.img img{
+    width: 550px;
+    height: auto ;
+    }
+
+    .main{
+        display: grid;
+        grid-template-columns: repeat(2, 400px);
+        gap: 30px;
+        justify-content:center;
+        width: 80%;
+        margin-top: 10px;
+    }
+main h2{ position: absolute;
+top:25%;
+left: 59.9%;}
+main h5{ position: absolute;
+    top:30%;
+    left: 59.9%;
+letter-spacing: 2px;}
+
+main h4{
+    position: absolute;
+    top:34%;
+    left: 59.95%;
+    line-height: 30px;
+    color: rgb(63, 63, 63);
+    font-size: 18px;
+}
+
+main button{
+    width: 300px;
+    height: 45px;
+    border-color: rgb(219, 176, 160); 
+    background-color: rgb(219, 176, 160);
+    cursor: pointer;
+    padding:8px;
+}
+main button:hover{
+    background-color:rgb(236, 208, 177);
+    transition: 0.2s;
+    border-color:rgb(239, 202, 159);
+}
+
+#bota{
+    position: absolute;
+    top :65%;
+    left:60%;   }
+#bota a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
